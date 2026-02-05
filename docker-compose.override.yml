@@ -1,0 +1,32 @@
+services:
+  scheduler:
+    volumes:
+      - /Users/abhayparekh/.config/gcloud:/home/astro/.config/gcloud:ro
+    environment:
+      GOOGLE_APPLICATION_CREDENTIALS: /home/astro/.config/gcloud/application_default_credentials.json
+      GOOGLE_CLOUD_PROJECT: project-901d41e4-9c7e-4942-a40
+      CLOUDSDK_CORE_PROJECT: project-901d41e4-9c7e-4942-a40
+
+  api-server:
+    volumes:
+      - /Users/abhayparekh/.config/gcloud:/home/astro/.config/gcloud:ro
+    environment:
+      GOOGLE_APPLICATION_CREDENTIALS: /home/astro/.config/gcloud/application_default_credentials.json
+      GOOGLE_CLOUD_PROJECT: project-901d41e4-9c7e-4942-a40
+      CLOUDSDK_CORE_PROJECT: project-901d41e4-9c7e-4942-a40
+
+  dag-processor:
+    volumes:
+      - /Users/abhayparekh/.config/gcloud:/home/astro/.config/gcloud:ro
+    environment:
+      GOOGLE_APPLICATION_CREDENTIALS: /home/astro/.config/gcloud/application_default_credentials.json
+      GOOGLE_CLOUD_PROJECT: project-901d41e4-9c7e-4942-a40
+      CLOUDSDK_CORE_PROJECT: project-901d41e4-9c7e-4942-a40
+
+  triggerer:
+    volumes:
+      - /Users/abhayparekh/.config/gcloud:/home/astro/.config/gcloud:ro
+    environment:
+      GOOGLE_APPLICATION_CREDENTIALS: /home/astro/.config/gcloud/application_default_credentials.json
+      GOOGLE_CLOUD_PROJECT: project-901d41e4-9c7e-4942-a40
+      CLOUDSDK_CORE_PROJECT: project-901d41e4-9c7e-4942-a40
